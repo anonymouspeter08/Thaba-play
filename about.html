@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About / Help - Thaba Play</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+    <nav class="navbar navbar-expand fixed-top" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/logo.svg" alt="Thaba Play logo" width="34" height="34">
+          Thaba Play
+        </a>
+        <div class="nav-buttons-wrap" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="browse.html">Browse</a></li>
+            <li class="nav-item"><a class="nav-link" href="mylist.html">My List <span class="badge" id="listCount">0</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="signin.html" id="accountLink">Sign In</a></li>
+            <li class="nav-item" id="signupItem"><a class="nav-link" href="signup.html">Sign Up</a></li>
+            <li class="nav-item"><a class="nav-link active" href="about.html" aria-current="page">About / Help</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="container page-section">
+      <h1 class="page-title">About Thaba Play</h1>
+      <p>
+        Thaba Play (<em>thaba</em> means "mountain" in Sesotho) is a student-built streaming
+        platform. It gathers films, series, documentaries and learning videos in one place,
+        with a focus on stories from Lesotho and Southern Africa. It is aimed at students and
+        families who want something to watch and something to learn.
+      </p>
+
+      <h2 class="row-title">Frequently asked questions</h2>
+      <div class="accordion" id="faq">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">Is this a real streaming service?</button>
+          </h2>
+          <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faq">
+            <div class="accordion-body">No. It is a university web design project. Sign in and sign up are demos that only work inside your own browser.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">Where is My List saved?</button>
+          </h2>
+          <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faq">
+            <div class="accordion-body">In your own browser (localStorage). It stays after you refresh, but not on other devices.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">Can I watch the full movies here?</button>
+          </h2>
+          <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faq">
+            <div class="accordion-body">No. Thaba Play shows trailers and links to legal websites. Press Where to watch on a title to see which legal services have it.</div>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="row-title">Legal streaming services</h2>
+      <p>These are official websites where you can watch films legally:</p>
+      <ul>
+        <li><a href="https://tubitv.com" target="_blank" rel="noopener">Tubi</a> (free with ads)</li>
+        <li><a href="https://pluto.tv" target="_blank" rel="noopener">Pluto TV</a> (free with ads)</li>
+        <li><a href="https://www.kanopy.com" target="_blank" rel="noopener">Kanopy</a> (free with a library card)</li>
+        <li><a href="https://www.netflix.com" target="_blank" rel="noopener">Netflix</a> (paid)</li>
+        <li><a href="https://www.youtube.com/movies" target="_blank" rel="noopener">YouTube Movies</a> (rent or buy)</li>
+      </ul>
+
+      <h2 class="row-title">Contact</h2>
+      <p>Need help? Email <a href="mailto:help@thabaplay.example">help@thabaplay.example</a></p>
+
+      <h2 class="row-title">Credits and attribution</h2>
+      <p>
+        All trailers are embedded from YouTube and belong to their studios and owners. Big Buck Bunny,
+        Sintel, Tears of Steel, Elephants Dream and Cosmos Laundromat are free open movies by the
+        Blender Foundation / Blender Studio, licensed
+        <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY</a>.
+        Where to watch links use JustWatch. All posters and the logo were created by our group as original artwork.
+        Built with Bootstrap 5.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="text-center py-4">
+    <p class="mb-0">&copy; 2026 Thaba Play - Limkokwing University student project (BIWD1110/DIWD1110)</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/shared.js"></script>
+</body>
+</html>
